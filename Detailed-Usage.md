@@ -1,0 +1,1 @@
+This page contains detailed explanations and examples on how to send files to the server and how to access them later.
